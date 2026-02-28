@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\assets\\scripts\\conveyor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\conveyor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\assets\\scripts\\lasercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\lasercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|c:\\users\\brynj\\desktop\\b\u00E6kur fyrir h\u00ED\\game\\lasersandspace\\assets\\scripts\\laserracklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\laserracklayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\assets\\scripts\\laserrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\laserrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\assets\\scripts\\sandgridsim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sandgridsim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\assets\\scripts\\laseridentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\laseridentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\assets\\scripts\\laserentryactive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\laserentryactive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\assets\\scripts\\laserrackslotsauto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\laserrackslotsauto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\assets\\scripts\\lasercolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\lasercolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\assets\\scripts\\imageparticlespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3E733C-0400-0A3A-5009-97BF7016A4B3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\imageparticlespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LaserRackSlotsAuto.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserRackSlotsAuto.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LaserRackSlotsAuto.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserRackSlotsAuto.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LaserRackSlotsAuto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T16:03:07.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LaserRackLayout.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserRackLayout.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LaserRackLayout.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserRackLayout.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LaserRackLayout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:42:48.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LaserIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserIdentity.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LaserIdentity.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserIdentity.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LaserIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T12:31:13.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LaserColor.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserColor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LaserColor.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserColor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LaserColor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T12:30:30.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LaserController.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LaserController.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LaserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T01:31:36.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SandGridSim.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\SandGridSim.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SandGridSim.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\SandGridSim.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SandGridSim.cs",
+              "ViewState": "AgIAAD4CAAAAAAAAAAAwwFQCAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T01:20:50.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ImageParticleSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\ImageParticleSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ImageParticleSpawner.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\ImageParticleSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ImageParticleSpawner.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAuwK0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T21:05:44.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LaserRack.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserRack.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LaserRack.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserRack.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LaserRack.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAAowHcBAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:39:12.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LaserEntryActive.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserEntryActive.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LaserEntryActive.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\LaserEntryActive.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LaserEntryActive.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:38:45.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Conveyor.cs",
+              "DocumentMoniker": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\Conveyor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Conveyor.cs",
+              "ToolTip": "C:\\Users\\brynj\\Desktop\\B\u00E6kur fyrir H\u00CD\\Game\\LaserSandSpace\\Assets\\Scripts\\Conveyor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Conveyor.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAWwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:38:22.251Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
